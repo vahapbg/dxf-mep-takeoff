@@ -1,0 +1,7 @@
+__pycache__/
+*.dxf
+*.dwg
+*.xlsx
+*.png
+env/
+met/

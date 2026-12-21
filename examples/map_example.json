@@ -1,0 +1,5 @@
+{"katmanlar": {"SOGUK SU": "TS-SOGUK", "SICAK SU": "TS-SICAK", "PIS SU": "PS-ATIK", "KALORIFER*": "IS-GIDIS"},
+ "bloklar": {"RADYATOR": {"kalem": "Panel radyatör", "ozellik_attr": "TIP"}, "LAVABO": "Lavabo bağlantısı", "KLOZET": "Klozet bağlantısı"},
+ "cap_varsayilan": {"PS-ATIK": "Ø100"},
+ "bolgeler": [{"ad": "Tip kat x4", "kutu": [20000, 0, 30000, 8000], "carpan": 4}],
+ "haric_kutular": [[40000, 0, 50000, 8000]]}
